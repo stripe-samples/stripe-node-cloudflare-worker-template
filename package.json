@@ -12,7 +12,7 @@
   "license": "MIT",
   "dependencies": {
     "hono": "^4.3.11",
-    "stripe": "^15.8.0"
+    "stripe": "^23.2.0"
   },
   "devDependencies": {
     "wrangler": "^3.57.1"
