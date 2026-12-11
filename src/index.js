@@ -17,6 +17,7 @@ app.use('*', async (context, next) => {
 
   // Instantiate the Stripe client object 
   const stripe = new Stripe(stripeKey, {
+    apiVersion: "2026-11-18.endive",
     appInfo: {
       // For sample support and debugging, not required for production:
       name: "stripe-samples/stripe-node-cloudflare-worker-template",
@@ -46,7 +47,6 @@ app.get("/", async (context) => {
    * See https://stripe.com/docs/payments/accept-a-payment?integration=checkout.
    */
   const session = await stripe.checkout.sessions.create({
-    payment_method_types: ["card"],
     line_items: [
       {
         price_data: {
